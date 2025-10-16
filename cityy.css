@@ -1,0 +1,208 @@
+/* Tambahan style untuk link tour dan halaman detail */
+.tour-link {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    flex: 1;
+}
+
+.tour-link:hover {
+    color: #1e5799;
+}
+
+.tour-list li {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.tour-list li:hover {
+    background-color: #f9f9f9;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+
+/* Style untuk halaman detail tour */
+.tour-detail-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.tour-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tour-title {
+    color: #1e5799;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.tour-location {
+    color: #666;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.tour-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.tour-main {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.tour-sidebar {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.info-card {
+    margin-bottom: 25px;
+}
+
+.info-card h3 {
+    color: #1e5799;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #555;
+}
+
+.info-value {
+    color: #333;
+}
+
+.difficulty-easy {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.difficulty-moderate {
+    color: #ffc107;
+    font-weight: 600;
+}
+
+.difficulty-difficult {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #1e5799;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.back-button:hover {
+    background: #2989d8;
+    color: white;
+}
+
+/* Style untuk halaman all tours */
+.tours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.tour-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px);
+}
+
+.tour-card-header {
+    background: linear-gradient(135deg, #1e5799 0%, #2989d8 100%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.tour-card-number {
+    background: rgba(255,255,255,0.2);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-weight: bold;
+}
+
+.tour-card-body {
+    padding: 20px;
+}
+
+.tour-card-title {
+    color: #1e5799;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.tour-card-location {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.tour-card-description {
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.tour-card-link {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #1e5799;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.tour-card-link:hover {
+    background: #2989d8;
+}
+
+.page-title {
+    text-align: center;
+    color: #1e5799;
+    margin: 30px 0;
+    font-size: 2.2rem;
+}
